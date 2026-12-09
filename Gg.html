@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+<title>Gedi bar</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<style>
+.menu-item { color : yellow; }
+body { background: black; color: white; }
+h1 { color: green }
+</style>
+</head>
+<body>
+<div class="container text-center">
+<h1 style="color: white;">Gg Bar</h1>
+<div class="flex justify-center gap-4 text-center">
+<a class="menu-item" href="#home">Home</a>
+<a class="menu-item" href="#menu">Menu</a>
+<a class="menu-item" href="#about">About</a>
+<a class="menu-item" href="#gallery">Gallery</a>
+<a class="menu-item" href="#contact">Contact</a>
+</div>
+  <div class="border-2 border-green-500 bg-white p-4 rounded text-center" style="color: green">
+<p>Welcome to Gediyon bar and restorant. Open every day, 5pm to 2am. Happy Hour 5pm to 7pm.</p>
+  </div>
+<img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800" alt="Cocktail banner" style="width: 100%; max-width: 400px;">
+<h2 id="menu">Menu</h2>
+<p><b>Drinks</b></p>
+<p>Beer - $10</p>
+<p>Wine - $10</p>
+<p>Soft Drink - $10</p>
+<p><b>Cocktails</b></p>
+<p>Mojito - $12</p>
+<p>Old Fashioned - $13</p>
+<p>Gg Special - $15</p>
+<p><b>Food</b></p>
+<p>Gg Burger + Fries - $16</p>
+<p>Chicken Wings - $12</p>
+<p>French Fries - $10</p>
+
+<h2 id="about">About</h2>
+<p>Gg Bar opened in 2018 in Mount Rainier, Maryland. A small bar for friends, with good drinks, good food, and live music on Friday.</p>
+<h2 id="gallery">Gallery</h2>
+<img src="F.jpg"https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800" alt="Bar" style="width: 100%; max-width: 400px;">
+<h2 id="contact">Contact</h2>
+<p>Address: 123 Main Street, Mount Rainier, MD</p>
+<p>Phone: <a href="tel:2405550142">(240) 555-0142</a></p>
+<p>Open: 5pm to 2am, every day</p>
+<form>
+<input type="text" placeholder="Your name" style="color:green;"><br><br>
+<input type="text" placeholder="Your phone" style="color: black;"><br><br>
+<input type="text" placeholder="Your message" style="color: purple"><br><br>
+<button type="button">send</button>
+</form>
+</div>
+  <script>
+    $("#hello").click(function() {
+$("h1").text("Thank you! Call me now.");
+});
+  </script>
+</body>
+</html>
